@@ -1,0 +1,23 @@
+# Lake dependencies, build outputs and local caches
+.lake/
+.cache/
+/build/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.trace
+
+# Audit output and other logs
+[Ll]ogs/
+*.log
+
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+desktop.ini
