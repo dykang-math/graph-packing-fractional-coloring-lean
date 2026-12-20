@@ -12,10 +12,10 @@ This repository contains the Lean 4 statements and proofs of all four theorems a
 
 ## Abstract
 
-Let $H$ and $G$ be graphs on $n$ vertices with maximum degrees $\Delta(H),\Delta(G)\geq1$, and let $\Delta_0=\min\{\Delta(H),\Delta(G)\}$. If one of them has fractional chromatic number at most $r\geq2$, then $H$ and $G$ pack whenever
+Let $H$ and $G$ be graphs on $n$ vertices with maximum degrees $\Delta(H),\Delta(G)\geq1$, and let $\Delta_0=\min\lbrace \Delta(H),\Delta(G)\rbrace$. If one of them has fractional chromatic number at most $r\geq2$, then $H$ and $G$ pack whenever
 
 $$
-\Delta(H)\Delta(G)\leq cn\max\left\{1,\frac{\log\Delta_0}{\log r}\right\}
+\Delta(H)\Delta(G)\leq cn\max\left\lbrace 1,\frac{\log\Delta_0}{\log r}\right\rbrace
 $$
 
 for an absolute constant $c>0$. This answers a question of Allen, Böttcher, Skokan and Sudakov for graphs of bounded chromatic number. The bound is sharp up to an absolute constant even when both graphs have chromatic number at most $r$. It suffices that every neighborhood in one of the graphs induces a graph of fractional chromatic number at most $r$, so triangle-free graphs admit the same logarithmic improvement as bipartite graphs. For arbitrary graphs, a simpler version of the proof gives a packing when $\Delta_0$ is sufficiently large and
@@ -26,7 +26,7 @@ $$
 
 ## Theorem index
 
-[Graph packing](Papers/Shared/GraphTheory/Packing.lean#L30-L34) means that a bijection of the vertex sets maps each edge of the first graph to a nonedge of the second. Write $d=\min\{\Delta(H),\Delta(G)\}$ and $B=\max\{\Delta(H),\Delta(G)\}$. For real $r\ge 2$, [`L r s`](Papers/Paper02/Statements.lean#L16) is $\max\{1,\log s/\log r\}$ for $s>0$, with $L_r(0)=1$.
+[Graph packing](Papers/Shared/GraphTheory/Packing.lean#L30-L34) means that a bijection of the vertex sets maps each edge of the first graph to a nonedge of the second. Write $d=\min\lbrace \Delta(H),\Delta(G)\rbrace$ and $B=\max\lbrace \Delta(H),\Delta(G)\rbrace$. For real $r\ge 2$, [`L r s`](Papers/Paper02/Statements.lean#L16) is $\max\lbrace 1,\log s/\log r\rbrace$ for $s>0$, with $L_r(0)=1$.
 
 **Theorem 1.2** gives absolute constants $c>0$ and $C\ge 1$ that work for every positive integer $n$ and every real $r\ge 2$.
 
