@@ -4,6 +4,8 @@
 
 **Lean formalization**
 
+This is the Lean formalization of the work (https://arxiv.org/abs/2612.33206) by Dong Yeap Kang, Jaehoon Kim and Lu-Ming Zhang.
+
 The Lean formalization was developed by Dong Yeap Kang with substantial assistance from OpenAI Codex.
 
 This repository contains the Lean 4 statements and proofs of all four theorems and five lemmas in *Graph packing and fractional chromatic number*. The results include both parts of Theorem 1.2.
