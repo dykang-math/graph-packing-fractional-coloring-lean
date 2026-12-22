@@ -26,7 +26,7 @@ $$
 
 ## Theorem index
 
-[Graph packing](Papers/Shared/GraphTheory/Packing.lean#L30-L34) means that a bijection of the vertex sets maps each edge of the first graph to a nonedge of the second. Write $d=\min\lbrace \Delta(H),\Delta(G)\rbrace$ and $B=\max\lbrace \Delta(H),\Delta(G)\rbrace$. For real $r\ge 2$, [`L r s`](Papers/Paper02/Statements.lean#L16) is $\max\lbrace 1,\log s/\log r\rbrace$ for $s>0$, with $L_r(0)=1$.
+[Graph packing](Papers/Shared/GraphTheory/Packing.lean#L30-L34) means that a bijection of the vertex sets maps each edge of the first graph to a nonedge of the second. Write $d=\min\lbrace \Delta(H),\Delta(G)\rbrace$ and $B=\max\lbrace \Delta(H),\Delta(G)\rbrace$. For real $r\ge 2$, $L_r(s) := \max\lbrace 1,\log s/\log r\rbrace$ for $s>0$, with $L_r(0)=1$.
 
 **Theorem 1.2** gives absolute constants $c>0$ and $C\ge 1$ that work for every positive integer $n$ and every real $r\ge 2$.
 
