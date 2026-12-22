@@ -1,6 +1,6 @@
 # Graph packing and fractional chromatic number
 
-**Paper authors** — Dong Yeap Kang, Jaehoon Kim and Luming Zhang
+**Paper authors** — Dong Yeap Kang, Jaehoon Kim and Lu-Ming Zhang
 
 **Lean formalization**
 
